@@ -1,11 +1,26 @@
 # Landing-emailing — Méthode
 
-Ce projet n'est pas un projet de code. C'est un **écosystème de Skills Claude Code**
-pour le copywriting (landing pages, emails, tunnels de vente), construit en transformant
-des livres/frameworks de référence en Skills réutilisables.
+## Objectif concret du projet
+
+Produire des **audits marketing** livrés comme un mini-site : une page d'accueil avec un
+menu, un bouton "Présentation", et un bouton par audit produit (Audit Marketing Global,
+Audit Email, Rewrites Email, Templates Email...). C'est le format déjà utilisé pour le
+client Néovia.
+
+**Voir `audit-template/README.md` pour la marche à suivre : copier le dossier, remplir le
+brief avec le nom de la boîte, dire à Claude de lancer l'audit.**
+
+## Le reste : l'écosystème de Skills copywriting
+
+En complément, ce projet s'appuie sur un **écosystème de Skills Claude Code** pour le
+copywriting (landing pages, emails, tunnels de vente), construit en transformant des
+livres/frameworks de référence en Skills réutilisables. Ces Skills nourrissent la qualité
+des audits et des rewrites produits.
 
 Les Skills elles-mêmes vivent au niveau du compte Claude (`~/.claude/skills/`), pas dans
-ce repo. Ce repo sert de mémoire durable de la méthode, pour la répliquer sur d'autres domaines.
+ce repo (à l'exception de `audit-template/.claude/skills/emailing-strategy`, qui est propre
+au modèle d'audit). Ce repo sert de mémoire durable de la méthode, pour la répliquer sur
+d'autres domaines.
 
 ## Skills déjà créées
 
