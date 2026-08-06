@@ -44,10 +44,28 @@ Utiliser WebFetch sur le site et les réseaux sociaux fournis. Un fichier par so
 `_research/` (ex : `collect-website.md`, `collect-social-linkedin.md`). Extraire aussi le
 logo du client depuis la page d'accueil — il remplacera le logo dans le bandeau des pages.
 
+**Meta (Facebook, Instagram) bloque presque toujours les accès automatiques.** Si WebFetch
+échoue dessus, ne pas insister avec des variantes d'URL : essayer plutôt d'y accéder via le
+navigateur réel de l'utilisateur si l'outil est disponible (souvent plus fiable, vraie
+session connectée). Si ça échoue quand même, le noter explicitement dans le fichier
+`_research/` correspondant (ex : "Accès Facebook bloqué — non vérifié automatiquement,
+à vérifier manuellement") plutôt que de laisser un vide ou de deviner.
+
 ## Étape 3 — Analyse
 
 Un fichier par axe dans `_analysis/` : copywriting/CRO, SEO/contenu, délivrabilité,
 réseaux sociaux/branding — et email si des emails ont été fournis.
+
+**Règle stricte de scoring : une source inaccessible n'est jamais un 0.**
+Un score bas (0, ou une mauvaise note) doit toujours refléter une vraie évaluation de ce
+qui a été observé. Si une source n'a pas pu être consultée (Meta bloqué, site down, page
+protégée par login...), ne jamais la noter comme si c'était un mauvais résultat. Dans ce
+cas :
+- Exclure cet axe du score agrégé plutôt que de compter un 0 qui fait baisser la moyenne
+  injustement
+- Écrire "Non accessible — à vérifier manuellement" à la place d'une note chiffrée
+- Lister clairement, dans le rapport final, tout ce qui n'a pas pu être vérifié, pour que
+  le client (ou l'utilisateur) sache quoi contrôler lui-même
 
 ## Étape 4 — Audit et réécriture email (si des emails ont été fournis)
 
